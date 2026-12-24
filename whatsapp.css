@@ -38,9 +38,10 @@
   white-space: nowrap;
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.3s ease;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
+/* Added by whatsapp.js after load, so the label starts hidden instead of fading out as the page opens */
+.whatsapp-tooltip.fades { transition: opacity 0.3s ease; }
 .whatsapp-float:hover .whatsapp-tooltip { opacity: 1; }
 .whatsapp-tooltip.mobile-show { opacity: 1; }
 .whatsapp-float.at-footer { opacity: 0; pointer-events: none; }
